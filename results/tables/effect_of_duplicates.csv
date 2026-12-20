@@ -1,0 +1,5 @@
+dataset,rows with duplicates,rows without,% of test rows also in train,RF accuracy WITH duplicates,RF accuracy WITHOUT duplicates
+D01,1189,917,35.7,95.0,88.0
+D03,1025,302,98.5,100.0,78.7
+D08,520,251,69.2,98.1,92.2
+D10,951,319,91.1,96.3,81.2

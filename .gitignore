@@ -1,0 +1,13 @@
+# Python virtual environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# CatBoost temporary folder
+catboost_info/
+
+# OS files
+.DS_Store
+Thumbs.db
