@@ -1,16 +1,16 @@
 model,accuracy,precision,recall,f1,auc,auprc,mean rank,family
-CatBoost,5.56,6.09,5.97,5.47,6.09,6.81,6.0,Boosting
-Two-Level Stacking,6.69,7.0,6.88,7.31,5.91,5.56,6.56,Stacking
-Multi-Level Stacking,6.88,7.94,6.47,6.81,6.59,6.0,6.78,Stacking
-LogitBoost,7.19,6.38,7.44,7.09,6.28,6.62,6.83,Boosting
-Random Forest,6.91,7.97,6.78,6.69,6.84,7.0,7.03,Bagging
-XGBoost,7.03,7.59,7.66,7.16,7.25,7.38,7.34,Boosting
-LightGBM,7.66,8.12,7.28,7.5,6.59,7.31,7.41,Boosting
-Extra Trees,7.28,6.56,8.47,8.0,7.16,7.12,7.43,Bagging
-Classical Stacking,7.62,8.34,8.12,8.03,7.59,5.62,7.55,Stacking
-Classical Boosting,8.44,7.88,8.47,8.41,7.47,6.75,7.9,Boosting
-AdaBoost,8.44,7.84,9.06,8.78,7.22,7.94,8.21,Boosting
-Random Subspace,8.38,8.09,8.16,8.31,8.78,8.69,8.4,Bagging
-Classical Bagging,10.12,9.34,8.09,8.84,10.31,10.06,9.46,Bagging
-Dagging,10.0,9.47,9.97,9.69,11.53,12.25,10.48,Bagging
-Decision Tree,11.81,11.38,11.19,11.91,14.38,14.88,12.59,Bagging
+CatBoost,5.12,5.91,5.34,4.91,5.78,6.56,5.6,Boosting
+Two-Level Stacking,6.56,7.0,6.75,7.12,6.19,6.06,6.61,Stacking
+LightGBM,7.0,7.56,6.78,6.75,5.94,6.56,6.76,Boosting
+Multi-Level Stacking,6.69,7.03,7.53,7.03,6.78,6.69,6.96,Stacking
+Random Forest,6.78,7.84,6.44,6.56,6.97,7.38,7.0,Bagging
+XGBoost,7.09,7.41,7.84,7.28,6.75,6.56,7.16,Boosting
+Classical Stacking,7.16,7.91,8.0,7.47,7.22,5.25,7.17,Stacking
+LogitBoost,7.91,7.06,7.56,7.72,6.72,6.75,7.29,Boosting
+Classical Boosting,7.81,7.66,7.5,7.75,7.59,6.81,7.52,Boosting
+Extra Trees,7.88,6.56,9.31,8.75,7.28,7.12,7.82,Bagging
+AdaBoost,8.31,7.94,8.56,8.56,7.03,7.75,8.02,Boosting
+Random Subspace,8.75,8.47,8.31,8.69,9.03,8.94,8.7,Bagging
+Classical Bagging,10.34,9.62,8.34,9.06,10.69,10.44,9.75,Bagging
+Dagging,9.97,9.97,9.59,9.56,11.72,12.19,10.5,Bagging
+Decision Tree,12.62,12.06,12.12,12.78,14.31,14.94,13.14,Bagging

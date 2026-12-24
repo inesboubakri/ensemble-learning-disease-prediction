@@ -11,3 +11,8 @@ catboost_info/
 # OS files
 .DS_Store
 Thumbs.db
+
+# private notes of the team
+/explanation.txt
+/presentation.txt
+/q+a.txt

@@ -1,0 +1,30 @@
+model,hyperparameter,times chosen (out of 16),most often
+Classical Bagging,n_estimators,"50: 7x, 100: 9x",100
+Classical Bagging,max_samples,"0.7: 9x, 1.0: 7x",0.7
+Decision Tree,max_depth,"3: 8x, 5: 5x, None: 3x",3
+Decision Tree,min_samples_leaf,"1: 12x, 5: 4x",1
+Dagging,n_estimators,"3: 5x, 5: 7x, 10: 4x",5
+Dagging,max_depth,"3: 11x, None: 5x",3
+Random Forest,n_estimators,"100: 10x, 300: 6x",100
+Random Forest,max_depth,"None: 7x, 8: 9x",8
+Extra Trees,n_estimators,"100: 9x, 300: 7x",100
+Extra Trees,max_depth,"None: 5x, 8: 11x",8
+Random Subspace,n_estimators,"50: 11x, 100: 5x",50
+Random Subspace,max_features,"0.5: 12x, 0.7: 4x",0.5
+Classical Boosting,n_estimators,"100: 9x, 200: 7x",100
+Classical Boosting,learning_rate,"0.05: 12x, 0.1: 4x",0.05
+AdaBoost,n_estimators,"50: 6x, 100: 5x, 200: 5x",50
+AdaBoost,learning_rate,"0.5: 12x, 1.0: 4x",0.5
+CatBoost,depth,"4: 11x, 6: 5x",4
+CatBoost,learning_rate,"0.05: 10x, 0.1: 6x",0.05
+XGBoost,n_estimators,"100: 11x, 200: 5x",100
+XGBoost,max_depth,"3: 13x, 5: 3x",3
+XGBoost,learning_rate,"0.05: 12x, 0.1: 4x",0.05
+LightGBM,n_estimators,"100: 13x, 200: 3x",100
+LightGBM,num_leaves,"15: 13x, 31: 3x",15
+LightGBM,learning_rate,"0.05: 12x, 0.1: 4x",0.05
+LogitBoost,n_estimators,"50: 12x, 100: 4x",50
+LogitBoost,max_depth,"1: 12x, 2: 4x",1
+Classical Stacking,C,"0.1: 6x, 1: 5x, 10: 5x",0.1
+Two-Level Stacking,C,"0.1: 5x, 1: 6x, 10: 5x",1
+Multi-Level Stacking,C,"0.1: 7x, 1: 3x, 10: 6x",0.1

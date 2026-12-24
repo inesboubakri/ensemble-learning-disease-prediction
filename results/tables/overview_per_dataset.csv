@@ -1,7 +1,7 @@
 dataset,majority baseline,worst method,mean of 15 methods,best method,best method name,spread best-worst,gain of best over baseline
 D01,55.4,83.0,87.3,90.0,AdaBoost,7.0,34.6
-D02,54.1,70.0,77.2,82.0,LogitBoost,12.0,27.9
-D03,54.1,72.0,79.6,84.0,Decision Tree,12.0,29.9
+D02,54.1,67.0,79.2,85.0,LogitBoost,18.0,30.9
+D03,54.1,77.0,81.5,84.0,Classical Bagging,7.0,29.9
 D04,68.3,68.0,72.2,75.0,Classical Bagging,7.0,6.7
 D05,55.1,55.0,64.2,70.0,AdaBoost,15.0,14.9
 D06,71.1,69.0,71.9,76.0,Dagging,7.0,4.9

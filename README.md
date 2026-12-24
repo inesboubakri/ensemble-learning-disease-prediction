@@ -9,7 +9,7 @@ approaches for disease prediction using multiple datasets*, Health and Technolog
 Accuracy, Precision, Recall, F1, AUC, AUPRC and confusion matrices.
 
 While reproducing it we found and corrected several problems in the data used by the article (duplicated rows,
-data leakage, a wrong target column). Every decision is explained and demonstrated in the notebook.
+data leakage, a wrong target column, a reversed label). Every decision is explained and demonstrated in the notebook.
 
 ## Project structure
 
@@ -33,7 +33,7 @@ Ensemble_Learning-Project/
 
 ## Installation
 
-You need **Python 3.10 – 3.12**.
+You need **Python 3.12** (the version we used).
 
 ```powershell
 # 1. create and activate a virtual environment
@@ -45,7 +45,8 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-> scikit-learn is pinned to **1.6.1**. On some Windows computers, *Smart App Control* blocks a compiled file of
+> `requirements.txt` fixes the exact version of every library we installed, so everybody gets the same results.
+> scikit-learn stays at **1.6.1**: on some Windows computers, *Smart App Control* blocks a compiled file of
 > the newest scikit-learn version (error `DLL load failed ... a bloqué ce fichier`); version 1.6.1 works.
 
 ## How to run
@@ -65,7 +66,8 @@ Then **Kernel → Restart & Run All**. The notebook:
 To only look at the results without re-training everything, set `RUN_EXPERIMENTS = False` in Part 4: the saved
 file `results/tables/all_results.csv` is loaded instead.
 
-Everything uses the random seed `42`, so the results are reproducible.
+Everything uses the random seed `42`, and the library versions are fixed, so the results are reproducible
+(only the training times change from one run to another).
 
 ## Datasets
 

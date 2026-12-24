@@ -1,7 +1,7 @@
 ,article: mean acc.,ours: mean acc.,ours: majority baseline,difference (ours - article),main reason of the difference
 D01,92.0,87.3,55.4,-4.7,23 % duplicates removed
-D02,84.7,77.2,54.1,-7.5,same data (other split / protocol)
-D03,95.7,79.6,54.1,-16.1,70 % duplicates removed (D03 = D02)
+D02,84.7,79.2,54.1,-5.5,same data (other split / protocol)
+D03,95.7,81.5,54.1,-14.2,70 % duplicates removed (D03 = D02)
 D04,75.1,72.2,68.3,-2.9,'time' removed (leakage)
 D05,72.7,64.2,55.1,-8.5,real target (drinks) instead of 'selector'
 D06,72.9,71.9,71.1,-1.0,same data

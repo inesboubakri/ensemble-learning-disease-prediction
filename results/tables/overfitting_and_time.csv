@@ -1,16 +1,16 @@
 model,mean_cv_accuracy,mean_test_accuracy,total_train_time_s,cv - test
-Decision Tree,0.798,0.777,1.22,0.021
-Dagging,0.805,0.797,1.99,0.008
-Classical Stacking,0.828,0.808,5.95,0.021
-LightGBM,0.825,0.802,10.83,0.023
-XGBoost,0.821,0.808,11.2,0.013
-Classical Bagging,0.814,0.794,12.65,0.02
-Random Subspace,0.806,0.804,14.2,0.002
-LogitBoost,0.817,0.809,14.34,0.008
-Extra Trees,0.834,0.807,14.58,0.027
-Random Forest,0.823,0.81,18.73,0.013
-AdaBoost,0.81,0.796,20.39,0.014
-CatBoost,0.826,0.813,24.33,0.013
-Classical Boosting,0.812,0.803,30.62,0.009
-Multi-Level Stacking,0.825,0.81,153.35,0.016
-Two-Level Stacking,0.826,0.812,172.1,0.014
+Decision Tree,0.8,0.771,1.19,0.029
+Dagging,0.802,0.799,1.79,0.002
+Classical Stacking,0.828,0.813,4.79,0.016
+LightGBM,0.825,0.81,8.89,0.015
+XGBoost,0.822,0.811,10.52,0.01
+Classical Bagging,0.814,0.794,11.62,0.019
+LogitBoost,0.819,0.808,11.74,0.011
+Random Subspace,0.805,0.804,11.99,0.001
+Extra Trees,0.835,0.806,12.63,0.029
+AdaBoost,0.811,0.799,16.73,0.012
+Random Forest,0.823,0.813,16.85,0.009
+CatBoost,0.824,0.819,20.53,0.005
+Classical Boosting,0.812,0.809,23.74,0.003
+Multi-Level Stacking,0.823,0.813,140.13,0.011
+Two-Level Stacking,0.824,0.815,153.62,0.009
