@@ -1,6 +1,6 @@
 # Ensemble Learning for Disease Prediction: a reproduction study
 
-Advanced Machine Learning course, **Project 2: Ensemble Learning (classification)**
+Advanced Machine Learning course, **Project: Ensemble Learning (classification)**
 
 We reproduce the study of **Mahajan et al. (2024)**, *A comparative evaluation of machine learning ensemble
 approaches for disease prediction using multiple datasets*, Health and Technology 14:597–613
