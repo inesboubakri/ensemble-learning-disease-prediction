@@ -1,7 +1,0 @@
-model,accuracy,precision,recall,f1,auc,auprc
-Classical Bagging,79.4,75.6,73.0,73.8,84.9,80.0
-Random Forest,81.3,77.4,74.6,75.1,86.2,81.0
-Classical Boosting,80.9,77.0,73.4,74.5,86.1,81.1
-AdaBoost,79.9,75.2,70.7,71.7,86.3,80.3
-XGBoost,81.1,77.4,73.0,74.3,86.4,81.5
-Classical Stacking,81.3,77.2,72.5,74.1,86.4,82.7

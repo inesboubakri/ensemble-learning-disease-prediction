@@ -1,0 +1,7 @@
+﻿vérification,avec le problème (%),sans le problème (%)
+D01 doublons,95.0,88.0
+D03 doublons,95.6,80.3
+D08 doublons,98.1,92.2
+D10 doublons,96.3,81.2
+D07 fuite (règle d'une ligne),99.8,81.1
+D14 fuite (numéro de ligne),100.0,72.2

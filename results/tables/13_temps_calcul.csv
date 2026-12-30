@@ -1,0 +1,7 @@
+﻿modèle,nb de réglages testés,temps_fit,temps_total,accuracy
+Bagging,4,0.2226,12.7137,0.7941
+Random Forest,4,0.3153,13.0124,0.8133
+Gradient Boosting,4,0.496,19.0398,0.8087
+AdaBoost,6,0.2358,12.4159,0.7995
+XGBoost,8,0.1364,8.2246,0.8112
+Stacking,3,0.115,3.7749,0.8126

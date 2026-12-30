@@ -1,0 +1,15 @@
+﻿jeu,méthode,malades oubliés,recall (%),spécificité (%)
+D01,AdaBoost,10 sur 102,90.2,89.0
+D02,AdaBoost,7 sur 28,75.0,90.9
+D03,Bagging,5 sur 28,82.1,84.8
+D04,Bagging,10 sur 19,47.4,87.8
+D05,XGBoost,15 sur 31,51.6,84.2
+D06,Random Forest,3 sur 81,96.3,12.1
+D07,XGBoost,9 sur 62,85.5,85.7
+D08,Random Forest,4 sur 35,88.6,100.0
+D09,XGBoost,20 sur 54,63.0,86.0
+D10,Bagging,7 sur 18,61.1,91.3
+D11,Stacking,46 sur 122,62.3,85.0
+D12,Random Forest,0 sur 50,100.0,100.0
+D13,Random Forest,0 sur 50,100.0,100.0
+D14,Random Forest,1 sur 9,88.9,55.6

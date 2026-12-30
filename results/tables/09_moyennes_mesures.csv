@@ -1,0 +1,7 @@
+﻿modèle,accuracy,precision,recall,f1,auc
+Bagging,79.41,75.64,72.98,73.78,84.88
+Random Forest,81.33,77.35,74.59,75.07,86.21
+Gradient Boosting,80.87,77.01,73.43,74.48,86.1
+AdaBoost,79.95,75.18,70.69,71.74,86.28
+XGBoost,81.12,77.38,73.0,74.27,86.43
+Stacking,81.26,77.2,72.47,74.15,86.45

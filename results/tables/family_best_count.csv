@@ -1,4 +1,0 @@
-family,accuracy,precision,recall,f1,auc,auprc
-Bagging,11,7,8,8,5,5
-Boosting,12,9,13,13,11,12
-Stacking,10,9,8,6,7,8

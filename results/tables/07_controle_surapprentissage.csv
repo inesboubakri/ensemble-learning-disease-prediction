@@ -1,0 +1,7 @@
+﻿modèle,cv_accuracy,accuracy,écart
+Bagging,81.35,79.41,1.94
+Random Forest,82.28,81.33,0.95
+Gradient Boosting,81.17,80.87,0.3
+AdaBoost,81.11,79.95,1.16
+XGBoost,82.15,81.12,1.03
+Stacking,82.85,81.26,1.58
