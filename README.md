@@ -5,11 +5,36 @@ Advanced Machine Learning course, **Project: Ensemble Learning (classification)*
 We reproduce the study of **Mahajan et al. (2024)**, *A comparative evaluation of machine learning ensemble
 approaches for disease prediction using multiple datasets*, Health and Technology 14:597–613
 ([doi:10.1007/s12553-024-00835-w](https://doi.org/10.1007/s12553-024-00835-w)):
-**15 ensemble methods** (bagging, boosting and stacking variants) compared on **16 disease datasets** with
-Accuracy, Precision, Recall, F1, AUC, AUPRC and confusion matrices.
+the article compares 15 ensemble methods on 16 disease datasets. We compare **6 of them** on the **same 16 datasets**:
 
-While reproducing it we found and corrected several problems in the data used by the article (duplicated rows,
-data leakage, a wrong target column, a reversed label). Every decision is explained and demonstrated in the notebook.
+| Family | Methods |
+|---|---|
+| Bagging | Bagging, Random Forest |
+| Boosting | AdaBoost, Gradient Boosting, XGBoost |
+| Stacking | decision tree + k-NN + Naive Bayes + logistic regression, combined by a logistic regression |
+
+Scores: Accuracy, Precision, Recall, F1, AUC and confusion matrices.
+
+While preparing the data we found and corrected several problems in the public files (duplicated rows, data leakage,
+a wrong target column, reversed labels). Every decision is explained in the notebook.
+
+The notebook, the report and the presentation are written in **French**.
+
+## Main results
+
+| Method | Accuracy, 1 split (16 datasets) | Accuracy, 10 splits (14 datasets) | Average rank |
+|---|---|---|---|
+| Stacking | 81.3 % | **82.9 %** | 2.93 |
+| Random Forest | 81.3 % | 82.4 % | **2.89** |
+| XGBoost | 81.1 % | 82.2 % | 3.39 |
+| Gradient Boosting | 80.9 % | 82.1 % | 3.64 |
+| Bagging | 79.4 % | 81.9 % | 4.36 |
+| AdaBoost | 79.9 % | 81.0 % | 3.79 |
+
+* Stacking is often in front, but the differences are **not significant** (Friedman test, p = 0.27).
+* Duplicated rows and data leakage raise the accuracy by **6 to 28 points**: data quality matters more than the choice of the method.
+
+The 10-split test leaves out D03 (same patients as D02) and D15 (too long to run).
 
 ## Project structure
 
@@ -23,10 +48,10 @@ Ensemble_Learning-Project/
 │   ├── raw_data/                 <- the 16 datasets exactly as downloaded (D01 ... D16)
 │   └── cleaned_data/             <- the 16 datasets after cleaning (created by the notebook)
 ├── notebooks/
-│   └── Ensemble_Learning_Disease_Prediction.ipynb   <- the whole project, step by step
+│   └── Ensemble_Learning_version_finale.ipynb   <- the whole project, step by step
 ├── results/
-│   ├── tables/                   <- all result tables (CSV) used in the report
-│   └── figures/                  <- all figures (PNG) used in the report and presentation
+│   ├── tables/                   <- all result tables (CSV)
+│   └── figures/                  <- all figures (PNG) of the notebook
 ├── report/                       <- final report (PDF)
 └── presentation/                 <- final presentation (PPTX)
 ```
@@ -52,21 +77,22 @@ pip install -r requirements.txt
 ## How to run
 
 ```powershell
-jupyter notebook notebooks/Ensemble_Learning_Disease_Prediction.ipynb
+jupyter notebook notebooks/Ensemble_Learning_version_finale.ipynb
 ```
 
 Then **Kernel → Restart & Run All**. The notebook:
 
-1. reads the raw datasets from `data/raw_data/`, cleans them one by one and writes `data/cleaned_data/`
-2. defines the 15 ensemble methods (including our own Dagging and LogitBoost implementations)
-3. runs the main experiment (15 methods × 16 datasets, GridSearchCV with 5-fold CV) **about 15–30 minutes**
-4. builds all the tables and figures in `results/`
-5. runs the extra experiments (duplicates, leakage, PCA)
+1. reads the raw datasets from `data/raw_data/`, cleans them and writes `data/cleaned_data/`
+2. transforms the data and tests new variables, PCA and feature selection
+3. runs the main experiment (6 methods × 16 datasets, GridSearchCV with 5-fold CV), a few minutes
+4. repeats it on 10 different splits and runs a Friedman test, about 6 minutes
+5. measures the effect of the duplicates and of the leakage
+6. saves all the tables and figures in `results/`
 
-To only look at the results without re-training everything, set `RUN_EXPERIMENTS = False` in Part 4: the saved
-file `results/tables/all_results.csv` is loaded instead.
+To skip the 10-split experiment, set `RUN_STABILITY = False` in section 8.8: the saved file
+`results/tables/14_stabilite_10_decoupages.csv` is loaded instead.
 
-Everything uses the random seed `42`, and the library versions are fixed, so the results are reproducible
+The main experiment uses the random seed `42`, and the library versions are fixed, so the results are reproducible
 (only the training times change from one run to another).
 
 ## Datasets
@@ -99,12 +125,8 @@ All datasets are public. The raw files are included in `data/raw_data/`. Sources
 * Breiman L. (1996). Bagging predictors. *Machine Learning*, 24, 123–140.
 * Breiman L. (2001). Random forests. *Machine Learning*, 45, 5–32.
 * Freund Y., Schapire R. (1997). A decision-theoretic generalization of on-line learning and an application to boosting. *JCSS*, 55, 119–139.
-* Friedman J., Hastie T., Tibshirani R. (2000). Additive logistic regression: a statistical view of boosting. *Annals of Statistics*, 28, 337–407.
+* Friedman J. (2001). Greedy function approximation: a gradient boosting machine. *Annals of Statistics*, 29, 1189–1232.
 * Wolpert D. (1992). Stacked generalization. *Neural Networks*, 5, 241–259.
-* Ting K. M., Witten I. H. (1997). Stacking bagged and dagged models. *ICML*.
-* Ho T. K. (1998). The random subspace method for constructing decision forests. *IEEE TPAMI*, 20, 832–844.
 * Chen T., Guestrin C. (2016). XGBoost: a scalable tree boosting system. *KDD*.
-* Ke G. et al. (2017). LightGBM: a highly efficient gradient boosting decision tree. *NeurIPS*.
-* Prokhorenkova L. et al. (2018). CatBoost: unbiased boosting with categorical features. *NeurIPS*.
 * Demšar J. (2006). Statistical comparisons of classifiers over multiple data sets. *JMLR*, 7, 1–30.
 * Pedregosa F. et al. (2011). Scikit-learn: machine learning in Python. *JMLR*, 12, 2825–2830.
